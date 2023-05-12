@@ -15,10 +15,9 @@ Perso la façon dont je l ai géré c est que les clients envoie leur inputs (ke
 Yes, quand ton back doit “réveiller” ton front (lui envoyer de l info sans qu il en demande) t es obligé de passer pr un socket
 
 ### Jouer a plusieurs sur le reseau
-hello 
+
 pour le chat, les personnes qui parlent sont censées etre sur un navigateur different ? ca se passe comment en fait les personnes parlent d'ou ?
 genre un sur chrome , un sur safari ? Y'a d'autres trucs ?
-dhubleur (Damien)
- — 
-24/02/2023 14:52
-Tu peux en avoir plusieurs sur le meme navigateur, la plupart ont un systeme de "profile" pour avoir plusieurs comptes et donc cookies differents. Et tu peux aussi faire sur plusieurs postes differents (tu peux acceder a un poste en tappant son nom dans l url, genre http://e1r4p5
+
+
+Tu peux en avoir plusieurs sur le meme navigateur, la plupart ont un systeme de "profile" pour avoir plusieurs comptes et donc cookies differents. Et tu peux aussi faire sur plusieurs postes differents (tu peux acceder a un poste en tappant son nom dans l url, genre `http://e1r4p5`
