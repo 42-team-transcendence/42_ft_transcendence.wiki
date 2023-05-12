@@ -1,4 +1,4 @@
-### Sujet
+### Subject requirements
 - Everything has to be launch by a single call to: `docker-compose up --build`
 - When your computers in clusters run under Linux, you will use
 Docker in rootless mode for security reasons. This comes with 2
