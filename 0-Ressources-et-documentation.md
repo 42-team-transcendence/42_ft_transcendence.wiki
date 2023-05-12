@@ -5,6 +5,7 @@
 ### typescript
 
 ### react
+- https://react.dev/learn
 
 ### websockets
 - https://dev.to/koladev/websocket-with-react-nodejs-and-docker-building-a-chat-application-3447
