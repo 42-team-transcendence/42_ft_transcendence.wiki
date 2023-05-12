@@ -9,6 +9,32 @@ container. Depending on the project, your situation and the context,
 several fallbacks exist: Docker in a VM, rebuild you container after
 your changes, craft your own docker image with root as unique UID.
 
+## demarrer l'archi du projet
+
+### vu sur discord
+L'idéal est de créer et lancer un conteneur docker basé sur une image nodejs et d'y installer Nest, et de lier le dossier source du projet créer par NestJS à un dossier de ta machine hôte via un bind-mount
+
+
+Même si cette infrastructure docker est amenée à changer au fur et à mesure de vos besoin, mais cela permet de commencer à développer sur un environnement plus proche des conditions d'évaluation que d'installer le tout sur une machine physique.
+
+L'arborescence et la conf du projet inception peut être réutilisé pour donner quelque chose de ce genre
+
+```
+transcendance/
+         ├── docker-compose.yml
+         │
+         ├── Frontend/
+         │        ├── Dockerfile
+         |        └── src/
+         │
+         ├── Backend/
+         │        ├── Dockerfile
+         │        └── src/
+         │
+         └── Proxy/
+                ├── Dockerfile
+                └── conf
+```
 
 ## Paquets a installer
 
