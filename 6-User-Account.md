@@ -13,3 +13,6 @@ Docu
 - https://api.intra.42.fr/apidoc
 `Je pense que c est la doc qui est pas a jour, perso je fais tous mes call sur le /v2 et ca marche`
 - comment revoquer l'autorisation de l'api 42 (https://api.intra.42.fr/oauth/authorize) ? tu peut le revoke depuis l'intra ou tu recup la clé API
+
+### OAuth 2.0
+- https://www.passportjs.org/packages/passport-oauth2/
