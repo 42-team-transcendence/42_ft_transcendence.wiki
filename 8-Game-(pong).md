@@ -5,3 +5,11 @@
 - You must offer some customization options (for example, power-ups or different maps). However, the user should be able to select a default version of the game without any extra features if they want to.
 - The game must be responsive!
 - Think about network issues, like unexpected disconnection or lag. You have to offer the best user experience possible.
+
+### Ou faire les calculs du jeu
+
+Surtout si les calculs sont côté clients tu peux tricher. En faisant tes calculs côté serveur et uniquement l affichage sur le client tu évite en partie la desnychro mais surtout tu as un arbitre de confiance
+
+Perso la façon dont je l ai géré c est que les clients envoie leur inputs (key press, key release) au serveur, le serveur fais tous les calculs de position,trajectoire et envoie la state aux clients à périodes régulières (ils envoies la position de la balle et des 2 raquettes avec leur tailles). Côté client y a vraiment juste du rendu du rectangle, cercle et c est le serveur qui calcul les angles, rebonds, … 
+
+Yes, quand ton back doit “réveiller” ton front (lui envoyer de l info sans qu il en demande) t es obligé de passer pr un socket
