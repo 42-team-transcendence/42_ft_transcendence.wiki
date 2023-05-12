@@ -1,0 +1,4 @@
+### Single Page Application
+a web application that interacts with the user by dynamically rewriting the current web page with new data from the [web server](https://en.wikipedia.org/wiki/Web_server), instead of the default method of a [web browser](https://en.wikipedia.org/wiki/Web_browser) loading entire new pages.
+
+In a SPA, a page refresh never occurs; instead, all necessary [HTML](https://en.wikipedia.org/wiki/HTML), [JavaScript](https://en.wikipedia.org/wiki/JavaScript), and [CSS](https://en.wikipedia.org/wiki/CSS) code is either retrieved by the browser with a single page load,[[1]](https://en.wikipedia.org/wiki/Single-page_application#cite_note-Flanagan2006-1) or the appropriate resources are dynamically loaded and added to the page as necessary, usually in response to user actions.
