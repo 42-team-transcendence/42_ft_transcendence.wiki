@@ -1,0 +1,1 @@
+inserer un schema de l'architecture
