@@ -6,3 +6,8 @@
 - The user should be able to add other users as friends and see their current status (online, offline, in a game, and so forth).
 - Stats (such as: wins and losses, ladder level, achievements, and so forth) have to be displayed on the user profile.
 - Each user should have a Match History including 1v1 games, ladder, and anything else useful. Anyone who is logged in should be able to consult it.
+
+## Authentication
+### 42 auth
+Docu
+- https://api.intra.42.fr/apidoc
