@@ -11,3 +11,4 @@
 ### 42 auth
 Docu
 - https://api.intra.42.fr/apidoc
+`Je pense que c est la doc qui est pas a jour, perso je fais tous mes call sur le /v2 et ca marche`
