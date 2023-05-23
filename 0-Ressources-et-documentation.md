@@ -21,6 +21,7 @@
 - https://docs.nestjs.com/ (docu officielle)
 - https://www.youtube.com/watch?v=GHTA143_b-s
 - https://geekflare.com/fr/introduction-nestjs/
+- https://www.youtube.com/watch?v=BrlQthcUHGw (NestJS Dockerized | Simple NestJS Starter dockerized | NestJS X Docker 01)
 
 ### docker + react et nodejs
 - https://montacerdk.medium.com/setup-dockerize-a-react-nest-monorepo-application-7a800060bd63
