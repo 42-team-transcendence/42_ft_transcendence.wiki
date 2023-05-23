@@ -1,4 +1,5 @@
 ### architecture application web
+- https://mermaid.js.org/intro/ (Mermaid lets you create diagrams and visualizations using text and code.)
 
 ### javascript
 
