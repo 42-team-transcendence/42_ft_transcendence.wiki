@@ -26,6 +26,7 @@
 - https://montacerdk.medium.com/setup-dockerize-a-react-nest-monorepo-application-7a800060bd63
 - https://dev.to/heyvenatdev/how-to-dockerize-a-react-app-with-nest-js-server-code-4ka
 - https://dev.to/koladev/websocket-with-react-nodejs-and-docker-building-a-chat-application-3447
+- https://notiz.dev/blog/dockerizing-nestjs-with-prisma-and-postgresql (Dockerizing a NestJS app with Prisma and PostgreSQL)
 
 ### bdd Postgresql et ORM
 - https://www.postgresql.org/docs/current/index.html
