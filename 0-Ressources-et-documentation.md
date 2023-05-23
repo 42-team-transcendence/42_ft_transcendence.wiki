@@ -18,7 +18,7 @@
 - https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61
 
 ### nestjs
-- recommandation de Benjamin, a priori bon tuto pour prendre en main nest avec des containers, la mise en place d'une authentification : https://www.youtube.com/watch?v=GHTA143_b-s
+- https://docs.nestjs.com/ (docu officielle)
 - https://www.youtube.com/watch?v=GHTA143_b-s
 - https://geekflare.com/fr/introduction-nestjs/
 
