@@ -8,6 +8,7 @@
 - https://www.typescriptlang.org/docs/handbook/intro.html
 
 ### react
+- [https://www.youtube.com/watch?v=dGcsHMXbSOA](https://www.youtube.com/watch?v=dGcsHMXbSOA)
 - https://react.dev/learn
 - https://www.freecodecamp.org/news/react-beginner-handbook/
 - https://www.freecodecamp.org/news/free-react-course-2022/
