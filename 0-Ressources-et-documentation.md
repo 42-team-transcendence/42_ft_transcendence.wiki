@@ -28,6 +28,7 @@
 - https://dev.to/heyvenatdev/how-to-dockerize-a-react-app-with-nest-js-server-code-4ka
 - https://dev.to/koladev/websocket-with-react-nodejs-and-docker-building-a-chat-application-3447
 - https://notiz.dev/blog/dockerizing-nestjs-with-prisma-and-postgresql (Dockerizing a NestJS app with Prisma and PostgreSQL)
+- https://www.kambu.pl/blog/creating-a-basic-node-js-server-nestjs-typescript-docker-typeorm-part-1/ (Creating a Basic Node.js Server (NestJS, TypeScript, Docker, TypeORM), Part 1)
 
 ### bdd Postgresql et ORM
 - https://www.postgresql.org/docs/current/index.html
