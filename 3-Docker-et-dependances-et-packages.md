@@ -37,7 +37,8 @@ transcendance/
 ```
 
 ## Paquets a installer
-
+- Lancer le container docker avec la BDD via docker compose
+- .env
 ### liste des dependances
 - Nodejs
 - Nestjs
