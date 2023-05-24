@@ -12,3 +12,6 @@ npx @nestjs/cli new project-test
 - on arrive pas a utiliser yarn du coup on utilise npm a la place
 - pour les scripts et toutes les commandes CLI utilisant `nest`, remplacer par `npx @nestjs/cli`
 - Si on a une erreur du type `@nestjs/common module not found`, reinstaller le module avec la commande `npm install @nestjs/common`
+
+### Prisma
+Pour installer Prisma ```npx install prisma
