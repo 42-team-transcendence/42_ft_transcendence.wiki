@@ -14,4 +14,4 @@ npx @nestjs/cli new project-test
 - Si on a une erreur du type `@nestjs/common module not found`, reinstaller le module avec la commande `npm install @nestjs/common`
 
 ### Prisma
-Pour installer Prisma ```npx install prisma``` puis ```npx install @prisma/client```
+Pour installer Prisma ```npx install prisma``` puis ```npx install @prisma/client```, pour finir ```npx prisma init```
