@@ -38,6 +38,18 @@ transcendance/
 
 ## Paquets a installer
 
+### liste des dependances
+- Nodejs
+- Nestjs
+- Prisma & prisma client : ORM pour BDD
+- argon2 (hash pwds)
+- class-validator, class-transformer : validation des donnees
+
+- Logiciels necessaires : Insomnia/Postman, Docker
+
+
+
+
 ```
 Je n'arrive pas a init un projet nestjs sur les machines de l'ecole, any issue ?
 `npm i -g @nestjs/cli`
