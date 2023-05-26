@@ -42,3 +42,6 @@
 
 ### Authentification
 - NestJs et JWT (Code with Vlad) : https://www.youtube.com/watch?v=uAKzFhE3rxU
+
+## Chaînes youtubes
+- cette chaine a l'air bien https://www.youtube.com/@CodeWithVlad/search?query=nest, https://www.youtube.com/@CodeWithVlad/search?query=react
