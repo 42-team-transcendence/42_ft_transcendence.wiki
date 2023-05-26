@@ -35,32 +35,3 @@ transcendance/
                 ├── Dockerfile
                 └── conf
 ```
-
-## Paquets a installer
-- Lancer le container docker avec la BDD via docker compose
-- .env
-### liste des dependances
-- Nodejs
-- Nestjs
-- Prisma & prisma client : ORM pour BDD
-- argon2 (hash pwds)
-- class-validator, class-transformer : validation des donnees
-
-- Logiciels necessaires : Insomnia/Postman, Docker
-
-
-
-
-```
-Je n'arrive pas a init un projet nestjs sur les machines de l'ecole, any issue ?
-`npm i -g @nestjs/cli`
-
-
-Tu peux l' installer en dev dependency (`npm i --save-dev xxx`), ensuite tu peux l'appeler de la sorte : `npx nest xxx`
-
-tu peux pas faire le -g (global) sur les dump de lecole car tu n'as pas les droits necessaires, mais rien ne tempecher dinstaller des modules localement dans un dossier
-
-https://stackoverflow.com/questions/57266622/unable-to-create-a-new-project-with-the-nest-cli
-npm i --save-dev @nestjs/cli
-npx @nestjs/cli new project-test
-```
