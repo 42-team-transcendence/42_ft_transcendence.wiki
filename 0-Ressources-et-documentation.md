@@ -39,3 +39,6 @@
 - https://www.youtube.com/watch?v=ZveW4_ZJtVY
 - https://www.postman.com/ (Postman is an API Platform for developers to design, build, test and iterate their APIs.)
 - https://openclassrooms.com/fr/courses/6573181-adoptez-les-api-rest-pour-vos-projets-web/7498761-utilisez-postman-pour-formuler-vos-requetes (OpenClassrooms pour utiliser Postman)
+
+### Authentification
+- NestJs et JWT (Code with Vlad) : https://www.youtube.com/watch?v=uAKzFhE3rxU
