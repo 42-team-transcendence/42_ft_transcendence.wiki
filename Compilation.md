@@ -1,7 +1,7 @@
-Pour compiler le projet:
+##Pour compiler le projet:
 
 `npx @nestjs/cli start --watch`
-pour installer des dependances manquantes, exemple avec argon2 : `npm install argon2` 
-pour 
+Si besoin, installer les dependances manquantes, exemple avec argon2 : `npm install argon2` 
 
-Si besoin de `npx prisma migrate dev`, ne pas oublier de lancer le docker avant `docker compose up dev-db -d` 
+Si besoin des changements ont lieux sur la page schema.prisma, ne pas oublier de `npx prisma migrate dev`. Important, le docker doit etre lancer pour que cela fontionne `docker compose up dev-db -d`. 
+Ensuite check `npx prisma studio `, une page localhost:5555 doit s'ouvrir
