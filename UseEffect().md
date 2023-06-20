@@ -1,5 +1,3 @@
-Bien sûr ! Je serai heureux d'expliquer le fonctionnement des `useEffect` en React pour un enfant.
-
 Imagine que tu as une chambre dans laquelle tu joues avec tes jouets. Parfois, tu veux faire quelque chose lorsque quelque chose se produit dans ta chambre, comme quand ta maman nettoie ta chambre ou quand ton papa te donne un nouveau jouet.
 
 Eh bien, `useEffect` est comme un gardien dans ta chambre qui observe certains changements et te permet de faire quelque chose en réponse à ces changements.
