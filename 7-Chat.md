@@ -11,3 +11,13 @@ limited time) other users, but not the channel owners.
 - The user should be able to invite other users to play a Pong game through the chat
 interface.
 - The user should be able to access other players profiles through the chat interface
+
+## Socket IO
+Socket.IO is composed of two parts:
+- A server that integrates with (or mounts on) the Node.JS HTTP Server [socket.io](https://github.com/socketio/socket.io)
+- A client library that loads on the browser side [socket.io-client](https://github.com/socketio/socket.io-client)
+
+During development, socket.io serves the client automatically for us
+
+## Nest JS et websockets libraries
+https://stackoverflow.com/questions/73339762/what-is-the-difference-between-nestjs-websockets-and-nestjs-platform-socket-io
