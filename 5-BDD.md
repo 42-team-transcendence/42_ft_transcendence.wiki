@@ -18,4 +18,5 @@
 - tutoriels Prisma : https://playground.prisma.io/guides/relations_many-to-many-explicit?step=0
 
 ## Modéliser des tables pour un jeu en 1 vs 1
+- https://stackoverflow.com/questions/73406248/relation-two-to-many-with-prisma
 - https://stackoverflow.com/questions/17355846/database-schema-for-two-player-games
