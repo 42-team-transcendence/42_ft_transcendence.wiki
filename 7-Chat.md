@@ -20,4 +20,10 @@ Socket.IO is composed of two parts:
 During development, socket.io serves the client automatically for us
 
 ## Nest JS et websockets libraries
-https://stackoverflow.com/questions/73339762/what-is-the-difference-between-nestjs-websockets-and-nestjs-platform-socket-io
+- https://stackoverflow.com/questions/73339762/what-is-the-difference-between-nestjs-websockets-and-nestjs-platform-socket-io
+
+- Handling CORS with socket.io : https://socket.io/docs/v4/handling-cors
+
+
+## websockets and React
+- How to use socket.io with React : https://socket.io/how-to/use-with-react
