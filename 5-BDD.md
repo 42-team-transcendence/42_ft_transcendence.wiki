@@ -4,9 +4,9 @@
 
 ## Prisma
 ### prisma CLI and commands
-- A chaque fois qu on modifie le schema prisma, il faut faire une migration pour rendre effective la modif dans notre BDD
-
-`npx prisma migrate dev`
+A chaque fois qu on modifie le schema prisma, il faut 
+- Faire une migration pour rendre effective la modif dans notre BDD : `npx prisma migrate dev`
+- Régénérer prisma client (la librairie prisma qu'on utilise dans notre code dans nest) pour qu'on puisse faire les requêtes en javascript à notre BDD : `npx prisma generate`
 
 ### Apprendre Prisma
 - guides et tutos faciles pour modifier le schema prisma et faire les migrations : https://playground.prisma.io/guides
