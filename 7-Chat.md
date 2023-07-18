@@ -21,9 +21,13 @@ During development, socket.io serves the client automatically for us
 
 ## Nest JS et websockets libraries
 - https://stackoverflow.com/questions/73339762/what-is-the-difference-between-nestjs-websockets-and-nestjs-platform-socket-io
-
 - Handling CORS with socket.io : https://socket.io/docs/v4/handling-cors
 
-
-## websockets and React
+## Implémentation du Chat dans le code
+### Tutoriels
+Cette série de tuto a l'air vraiment bien : https://www.youtube.com/watch?v=EFvAusAWlJE&list=PL_cUvD4qzbkzS16TsnJDLbHuWBkKIbeVr&index=4
+### websockets and React
 - How to use socket.io with React : https://socket.io/how-to/use-with-react
+
+## Modélisation en DB
+Cette modélisation est claire et simple : https://stackoverflow.com/questions/46484989/database-schema-for-chat-private-and-group
