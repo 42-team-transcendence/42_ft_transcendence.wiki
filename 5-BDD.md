@@ -17,6 +17,9 @@ A chaque fois qu on modifie le schema prisma, il faut
 - comprendre les relations "many to many" et comment les mettre en place : https://www.youtube.com/watch?v=1eUn6lsZ7c4
 - tutoriels Prisma : https://playground.prisma.io/guides/relations_many-to-many-explicit?step=0
 
+## Prisma Client (requêtes à la DB)
+- tip : pour requêter plusieurs tables d'un coup : https://www.prisma.io/docs/concepts/components/prisma-client/relation-queries#nested-writes
+
 ## Modéliser des tables pour un jeu en 1 vs 1
 - https://stackoverflow.com/questions/73406248/relation-two-to-many-with-prisma
 - https://stackoverflow.com/questions/17355846/database-schema-for-two-player-games
