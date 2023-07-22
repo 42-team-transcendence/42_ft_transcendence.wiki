@@ -31,3 +31,9 @@ Cette série de tuto a l'air vraiment bien : https://www.youtube.com/watch?v=EFv
 
 ## Modélisation en DB
 Cette modélisation est claire et simple : https://stackoverflow.com/questions/46484989/database-schema-for-chat-private-and-group
+
+## Sockets and check user authorizations
+- https://stackoverflow.com/questions/4753957/socket-io-authentication
+- https://stackoverflow.com/questions/58670553/nestjs-gateway-websocket-how-to-send-jwt-access-token-through-socket-emit
+- https://www.youtube.com/watch?v=tUNaSRa5CFA&list=PLnrGn4P6C4P5J2rSSyiAyxZegws4SS8ey&index=10
+- https://github.com/nestjs/nest/issues/882
