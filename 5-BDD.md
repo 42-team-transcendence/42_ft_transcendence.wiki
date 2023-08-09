@@ -8,6 +8,12 @@ A chaque fois qu on modifie le schema prisma, il faut
 - Faire une migration pour rendre effective la modif dans notre BDD : `npx prisma migrate dev`
 - Régénérer prisma client (la librairie prisma qu'on utilise dans notre code dans nest) pour qu'on puisse faire les requêtes en javascript à notre BDD : `npx prisma generate`
 
+
+### migration fails
+quand on a un problème de migration incompatible avec nos données déjà en DB, et qu'on est en phase de dev
+- A la racine lancer le container dev-db : `docker compose up dev-db`
+- `npx prisma migrate reset` : reset les données de notre DB avant de recréer les migrations
+
 ### Apprendre Prisma
 - guides et tutos faciles pour modifier le schema prisma et faire les migrations : https://playground.prisma.io/guides
 - guides et tutos pour utiliser prisma client et faire des requêtes dans le code côté server : https://playground.prisma.io/examples/reading/find/find-all?host=playground.prisma.io&path=examples
