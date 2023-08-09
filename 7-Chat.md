@@ -19,6 +19,8 @@ Socket.IO is composed of two parts:
 
 During development, socket.io serves the client automatically for us
 
+- tutoriels du site socket.io : https://socket.io/get-started/private-messaging-part-1/
+
 ## Nest JS et websockets libraries
 - https://stackoverflow.com/questions/73339762/what-is-the-difference-between-nestjs-websockets-and-nestjs-platform-socket-io
 - Handling CORS with socket.io : https://socket.io/docs/v4/handling-cors
