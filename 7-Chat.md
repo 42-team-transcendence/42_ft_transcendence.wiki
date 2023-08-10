@@ -43,5 +43,5 @@ https://stackoverflow.com/questions/4743592/send-additional-data-on-socket-conne
 - https://www.youtube.com/watch?v=tUNaSRa5CFA&list=PLnrGn4P6C4P5J2rSSyiAyxZegws4SS8ey&index=10
 - https://github.com/nestjs/nest/issues/882
 
-### sessions et stockage cote front
+## sessions, stockage, socket IO rooms
 - https://socket.io/get-started/private-messaging-part-2/
