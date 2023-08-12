@@ -27,7 +27,8 @@ During development, socket.io serves the client automatically for us
 
 ## Implémentation du Chat dans le code
 ### Tutoriels
-Cette série de tuto a l'air vraiment bien : https://www.youtube.com/watch?v=EFvAusAWlJE&list=PL_cUvD4qzbkzS16TsnJDLbHuWBkKIbeVr&index=4
+- Cette série de tuto a l'air vraiment bien : https://www.youtube.com/watch?v=EFvAusAWlJE&list=PL_cUvD4qzbkzS16TsnJDLbHuWBkKIbeVr&index=4
+- Cette série aussi a l'air pas mal : https://www.youtube.com/playlist?list=PLBHzlq7ILbsaL1sZxJIxrc4ofSPAMSTzr
 ### websockets and React
 - How to use socket.io with React : https://socket.io/how-to/use-with-react
 
