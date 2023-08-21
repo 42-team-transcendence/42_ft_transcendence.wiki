@@ -18,6 +18,9 @@ quand on a un problème de migration incompatible avec nos données déjà en DB
 - guides et tutos faciles pour modifier le schema prisma et faire les migrations : https://playground.prisma.io/guides
 - guides et tutos pour utiliser prisma client et faire des requêtes dans le code côté server : https://playground.prisma.io/examples/reading/find/find-all?host=playground.prisma.io&path=examples
 
+## Visualisation de la DB
+- pour visualiser notre schema de DB, copier le prisma.schema ici : https://prisma-erd.simonknott.de/
+
 ## Relations entre tables (models dans prisma)
 - Il existe 3 types de relations : https://www.prisma.io/docs/concepts/components/prisma-schema/relations
 - comprendre les relations "many to many" et comment les mettre en place : https://www.youtube.com/watch?v=1eUn6lsZ7c4
