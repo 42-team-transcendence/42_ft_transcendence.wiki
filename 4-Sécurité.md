@@ -14,3 +14,6 @@ Whereas **sanitizing** means to ensure that the format of the input doesn't brea
 - validation des données pour les websockets : https://stackoverflow.com/questions/60749135/nestjs-validationpipe-in-websocketgateway-returns-internal-server-error
 ### Sanitization
 - https://stackoverflow.com/questions/64313399/how-to-properly-sanitize-nestjs-input
+
+## Websockets
+- validation et authorization : https://www.delightfulengineering.com/blog/nest-websockets/pipes-and-validation
