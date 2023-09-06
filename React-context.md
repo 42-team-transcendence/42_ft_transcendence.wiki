@@ -1,0 +1,2 @@
+- https://dmitripavlutin.com/react-context-and-usecontext/#comments
+- https://stackoverflow.com/questions/72372760/use-context-to-share-content-after-socket-connection-in-react
