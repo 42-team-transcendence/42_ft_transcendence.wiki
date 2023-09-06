@@ -36,3 +36,11 @@ quand on a un problème de migration incompatible avec nos données déjà en DB
 ## Modéliser des tables pour un jeu en 1 vs 1
 - https://stackoverflow.com/questions/73406248/relation-two-to-many-with-prisma
 - https://stackoverflow.com/questions/17355846/database-schema-for-two-player-games
+
+## exclude data from DB queries (such as password)
+- https://stackoverflow.com/questions/68140035/exclude-users-password-from-query-with-prisma-2
+- https://www.prisma.io/docs/concepts/components/prisma-client/excluding-fields
+
+Actually, I think the most efficient way to do it (especially in case you are using this as an API response) is to use [class-transformer](https://github.com/typestack/class-transformer). With it, you can create a DTO class for the user, that doesn't expose, for example, the password field. Then, use the plainToClass function to convert the user entity (that comes from Prisma and includes the password) to the user DTO class (that doesn't include the user's password). That's how you get rid of the password.
+- https://stackoverflow.com/questions/50360101/how-to-exclude-entity-field-from-returned-by-controller-json-nestjs-typeorm
+- https://docs.nestjs.com/techniques/serialization#exclude-properties
