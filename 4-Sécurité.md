@@ -31,3 +31,5 @@ Actually, I think the most efficient way to do it (especially in case you are us
 
 - https://docs.nestjs.com/techniques/serialization#exclude-properties
 - https://stackoverflow.com/questions/50360101/how-to-exclude-entity-field-from-returned-by-controller-json-nestjs-typeorm
+
+- Voir aussi ce lien pour créer un custom interceptor : https://docs.nestjs.com/interceptors#binding-interceptors
