@@ -27,3 +27,6 @@ Il ne faut jamais envoyer les données sécurisées au front sauf quand c’est 
 Utiliser class-transform avec nestjs pour faire ça via les DTO:
 
 Actually, I think the most efficient way to do it (especially in case you are using this as an API response) is to use [class-transformer](https://github.com/typestack/class-transformer). With it, you can create a DTO class for the user, that doesn't expose, for example, the password field. Then, use the plainToClass function to convert the user entity (that comes from Prisma and includes the password) to the user DTO class (that doesn't include the user's password). That's how you get rid of the password.
+
+- https://docs.nestjs.com/techniques/serialization#exclude-properties
+- https://stackoverflow.com/questions/50360101/how-to-exclude-entity-field-from-returned-by-controller-json-nestjs-typeorm
