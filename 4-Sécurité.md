@@ -22,6 +22,7 @@ Prisma se charge de sanitization des données to prevent SQL injections : https:
 
 
 ## Serialization 
+Serialization is a process that happens before objects are returned in a network response. 
 Il ne faut jamais envoyer les données sécurisées au front sauf quand c’est nécessaire
 
 Utiliser class-transform avec nestjs pour faire ça via les DTO:
