@@ -16,7 +16,9 @@ Whereas **sanitizing** means to ensure that the format of the input doesn't brea
 - https://stackoverflow.com/questions/64313399/how-to-properly-sanitize-nestjs-input
 
 ### Prisma sanitization
-Prisma se charge de sanitization des données to prevent SQL injections : https://www.prisma.io/docs/concepts/components/prisma-client/raw-database-access#sql-injection
+Prisma se charge de sanitization des données to prevent SQL injections :
+- https://www.prisma.io/docs/concepts/components/prisma-client/raw-database-access#sql-injection
+- https://www.prisma.io/docs/concepts/overview/prisma-in-your-stack/is-prisma-an-orm#benefits-of-orms
 ## Websockets
 - validation et authorization : https://www.delightfulengineering.com/blog/nest-websockets/pipes-and-validation
 
