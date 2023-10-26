@@ -18,17 +18,16 @@ your changes, craft your own docker image with root as unique UID.
 ## Erreurs avec Docker / Macs
 I had the same issue on my Mac. It was working well, suddenly, one day it stops working. After searching a lot, I was able to run it again by the following method:
 
-Go to finder and open Applications > Utilities > Activity Monitor.app
+Go to finder and open ``Applications > Utilities > Activity Monitor.app``
 
 Find Docker or Docker Desktop (it was in Not responding mode in my case) and Force Kill the app.
 
 Run the following command in Terminal:
 
-sudo rm -rf ~/Library/Containers/com.docker.*
+`sudo rm -rf ~/Library/Containers/com.docker.*`
 
 Open the setting file in the terminal:
-
-sudo nano ~/Library/Group\ Containers/group.com.docker/settings.json
+`sudo nano ~/Library/Group\ Containers/group.com.docker/settings.json`
 
 then find "filesharingDirectories":
 
